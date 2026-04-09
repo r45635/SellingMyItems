@@ -67,20 +67,20 @@ export default async function SellerMessageThreadPage({
         className="inline-flex h-7 items-center gap-1 rounded-lg px-2.5 text-sm text-muted-foreground transition-all hover:bg-muted hover:text-foreground"
       >
         <ArrowLeft className="h-4 w-4" />
-        Back to messages
+        {t("backToMessages")}
       </Link>
 
       <div className="rounded-lg border p-4 space-y-1">
         <h1 className="text-xl font-semibold">{project.name}</h1>
         <p className="text-sm text-muted-foreground">
-          {buyer?.displayName ?? "Unknown buyer"}
+          {buyer?.displayName ?? t("unknownBuyer")}
           {buyer?.email ? ` (${buyer.email})` : ""}
         </p>
       </div>
 
       <div className="rounded-lg border p-4 space-y-3">
         {messages.length === 0 ? (
-          <p className="text-sm text-muted-foreground">No messages yet.</p>
+          <p className="text-sm text-muted-foreground">{t("noMessagesYet")}</p>
         ) : (
           messages.map((message) => {
             const isSellerMessage = message.senderId === user.id;
@@ -97,6 +97,9 @@ export default async function SellerMessageThreadPage({
                       : "bg-muted text-foreground"
                   }`}
                 >
+                  <p className="text-xs opacity-85 mb-1">
+                    {isSellerMessage ? t("you") : t("buyer")}
+                  </p>
                   <p className="whitespace-pre-wrap">{message.body}</p>
                   <p
                     className={`mt-1 text-[11px] ${
@@ -105,7 +108,7 @@ export default async function SellerMessageThreadPage({
                         : "text-muted-foreground"
                     }`}
                   >
-                    {new Date(message.createdAt).toLocaleString()}
+                    {t("sentAt")}: {new Date(message.createdAt).toLocaleString()}
                   </p>
                 </div>
               </div>
