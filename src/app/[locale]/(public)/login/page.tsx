@@ -78,6 +78,14 @@ export default function LoginPage() {
                 required
                 autoComplete="current-password"
               />
+              <div className="text-right">
+                <Link
+                  href="/forgot-password"
+                  className="text-xs text-muted-foreground hover:text-primary hover:underline"
+                >
+                  {t("forgotPassword")}
+                </Link>
+              </div>
             </div>
             {error ? (
               <p className="text-sm text-destructive">{error}</p>
