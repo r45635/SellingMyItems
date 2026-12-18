@@ -49,7 +49,7 @@ A user can hold multiple capabilities simultaneously (e.g. a seller is also a bu
 
 | Layer | Technology | Version |
 |---|---|---|
-| **Framework** | Next.js (App Router, Turbopack, `output: "standalone"`) | 16.2.2 |
+| **Framework** | Next.js (App Router, Turbopack, `output: "standalone"`) | 16.5.3 |
 | **Runtime** | Node.js | 22 |
 | **Language** | TypeScript (strict) | 5.x |
 | **UI** | React + Tailwind CSS + shadcn/ui | React 19.2.4 |
@@ -57,7 +57,7 @@ A user can hold multiple capabilities simultaneously (e.g. a seller is also a bu
 | **ORM** | Drizzle ORM (`postgres-js` driver) | 0.45.2 |
 | **Auth** | Self-hosted bcryptjs + PostgreSQL sessions | bcryptjs 3.0.3 |
 | **Cache / Rate limit** | Redis (ioredis), graceful in-memory fallback | ioredis 5.x |
-| **Image processing** | sharp (WebP conversion, resize, EXIF strip) | 0.34.5 |
+| **Image processing** | sharp (WebP conversion, resize, EXIF strip) | 0.35.6 |
 | **Storage** | Local filesystem (`/app/public/uploads`) | — |
 | **i18n** | next-intl (English + French) | 4.9.0 |
 | **Validation** | Zod + React Hook Form | Zod 4.3.6 |
